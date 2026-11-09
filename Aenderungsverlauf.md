@@ -4,7 +4,8 @@
 
 ## 1.1.2 · 2026-11-09
 
-- **Fixed:** Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
+- **Behoben:** deckerweb Library auf 1.3.0 und Updater auf 2.4.0 aktualisiert: normale Updates unabhängig vom Katalog, begrenzte Downloads und strengere Paketprüfung.
+- **Behoben:** Temporäre Komponentendaten werden auch bei gemeinsamer Deinstallation mehrerer Plugins zuverlässig bereinigt; Formulardaten bleiben unverändert.
 
 ## 1.1.1 · 2026-10-22
 
